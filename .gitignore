@@ -1,2 +1,5 @@
-# ignore all data files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
 *.csv
